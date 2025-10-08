@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+
+  <p id="texto">Este texto cambiará de color</p>
+  <button onclick="cambiarColor()">Cambiar color</button>
+
+  <hr>
+
+  <div id="contenedor"></div>
+  <button onclick="crearParrafo()">Crear párrafo</button>
+
+  <hr>
+
+  <ul id="lista">
+    <li>Elemento 1</li>
+    <li>Elemento 2</li>
+    <li>Elemento 3</li>
+  </ul>
+  <button onclick="eliminarUltimo()">Eliminar último</button>
+
+  <hr>
+
+  <h1 id="titulo" onmouseover="cambiarTexto()" onmouseout="restaurarTexto()">Hola Mundo</h1>
+
+  <hr>
+
+  <div id="caja">Soy un div</div>
+  <button onclick="mostrarOcultar()">Mostrar / Ocultar</button>
+
+</body>
+</html>
